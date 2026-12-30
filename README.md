@@ -31,7 +31,6 @@
 
 - [Syncote](https://github.com/Sprout0/syncote): 태블릿과 PC에서 쓰는 PDF 필기 · 다이어리 웹앱 ([써보기](https://sprout0.github.io/syncote/))
 - [snap2doodle](https://github.com/Sprout0/snap2doodle): 사진을 단순한 낙서로 바꾸는 도구, CVAE와 CGAN 비교
-- [보험 청구판정 도우미](https://github.com/HunGyung/2026_upstage): 약관 PDF에서 근거 조항을 찾아 청구 가능 여부를 알려주는 RAG 서비스 (팀)
 
 ## 기술
 
